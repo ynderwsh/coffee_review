@@ -15,10 +15,10 @@ struct ContentView: View {
 
                 // Слой 2: Кнопка в самом низу
                 VStack {
-                    Spacer()
+                    Spacer() // Сдвиг вверх
 
                     NavigationLink {
-                        SecondView()
+                        MainTabView()
                     } label: {
                         Text("Get Started")
                             .coffeePrimaryButtonStyle()
@@ -34,8 +34,4 @@ struct ContentView: View {
             }
         }
     }
-}
-
-#Preview {
-    ContentView()
 }
