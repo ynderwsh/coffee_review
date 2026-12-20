@@ -229,6 +229,6 @@ struct RatioSelectionView: View {
     }
 }
 
-#Preview {
-    MainTabView()
-}
+
+
+
