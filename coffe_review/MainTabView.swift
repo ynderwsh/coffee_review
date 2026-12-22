@@ -225,7 +225,7 @@ struct RatioSelectionView: View {
             } message: {
                 Text("Введите число от 10 до 20")
             }
-        } // <-- 3. Закрывающая скобка для NavigationStack
+        }
     }
 }
 

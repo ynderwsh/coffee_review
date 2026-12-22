@@ -97,22 +97,11 @@ struct BrewStepsView: View {
                         .background(Color.coffeeRoastDark)
                         .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
-                .padding(.top, 10)
+                .padding(.top, 20)
             }
             .padding()
         }
         .background(Color.coffeeCreamBg.ignoresSafeArea())
         .navigationTitle("Заваривание")
-    }
-}
-
-#Preview {
-    NavigationStack {
-        BrewStepsView(
-            method: brewMethods[0],
-            coffeeWeight: 15,
-            ratio: 16,
-            totalWater: 240
-        )
     }
 }
